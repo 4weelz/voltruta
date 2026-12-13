@@ -51,9 +51,8 @@ img {
     height: auto;
 }
 
-a:focus, button:focus {
-    outline: 3px solid #12544d;
-    outline-offset: 5px;
+a:focus {
+    outline: none;
 }
 
 header {
@@ -80,10 +79,6 @@ nav a {
     text-decoration: none;
     border-bottom: 2px solid transparent;
     transition: color 0.2s, border-color 0.2s;
-}
-
-nav a:focus {
-    outline: none;
 }
 
 nav a:hover, nav a.aktivna {
