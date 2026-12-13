@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakt forma za pitanja o električnim i hibridnim vozilima.">
+
+    <title>VoltRuta | Kontakt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <div class="kontejner zaglavlje">
+        <a class="logo" href="index.html">VoltRuta</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="usluge.html">Usluge</a></li>
+                <li><a href="pitanja.html">Česta pitanja</a></li>
+                <li><a href="kontakt.html" class="aktivna">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="sadrzaj">
+    <section class="naslov-stranice">
+        <div class="kontejner">
+            <p class="nadnaslov">Pitajte o onome što vas zanima</p>
+            <h1>Kontakt</h1>
+            <p>Izaberite temu i pošaljite nam poruku.</p>
+        </div>
+    </section>
+    <div class="kontejner sekcija kontakt-raspored">
+        <section class="kontakt-podaci">
+            <h2>Ostanimo u kontaktu</h2>
+            <p>Zanima vas električno ili hibridno vozilo? Izaberite temu i sastavite pitanje o vozilu, punjenju
+                ili pripremi izvoza.</p>
+            <h3>VoltRuta</h3>
+            <p>Informacije o izboru i pripremi izvoza električnih i hibridnih vozila.</p>
+            <h3>Teme</h3>
+            <p>Električna vozila, hibridi, baterija i izvozna dokumentacija.</p>
+            <h3>Vaše pitanje</h3>
+            <p>Opišite šta vas zanima i navedite vrstu pogona vozila.</p>
+            <p class="napomena">Za pitanje o konkretnom vozilu navedite marku, model i godište, ako su vam ti podaci
+                poznati.</p>
+        </section>
+
+        <form class="kontakt-forma" action="potvrda.html" method="get">
+            <h2>Napišite poruku</h2>
+            <p>Polja označena zvezdicom (*) su obavezna.</p>
+            <div class="polje">
+                <label for="ime">Ime i prezime *</label>
+                <input type="text" id="ime" required>
+            </div>
+            <div class="polje">
+                <label for="email">E-mail adresa *</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="polje">
+                <label for="telefon">Telefon</label>
+                <input type="tel" id="telefon">
+            </div>
+
+            <div class="polje">
+                <label for="tema">Tema poruke *</label>
+                <select id="tema" required>
+                    <option value="">Izaberite temu</option>
+                    <option value="elektricna">Električno vozilo</option>
+                    <option value="hibridna">Hibridno ili plug-in hibridno vozilo</option>
+                    <option value="dokumentacija">Izvozna dokumentacija</option>
+                    <option value="ostalo">Opšte pitanje</option>
+                </select>
+            </div>
+            <div class="polje">
+                <label for="poruka">Poruka *</label>
+                <textarea id="poruka" rows="5" required></textarea>
+            </div>
+            <div class="form-dugmad">
+                <button class="dugme" type="submit">Pošalji poruku</button>
+                <button class="dugme dugme-sekundarno" type="reset">Obriši unos</button>
+            </div>
+        </form>
+    </div>
+</main>
+
+<footer>
+    <div class="kontejner podnozje">
+        <div>
+            <strong>VoltRuta</strong>
+            <p>Električna i hibridna vozila.</p>
+        </div>
+        <p>Izbor vozila, baterija, punjenje i priprema izvoza.</p>
+        <a href="kontakt.html">Kontakt</a>
+    </div>
+</footer>
+</body>
+</html>

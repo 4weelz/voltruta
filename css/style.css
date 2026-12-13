@@ -1,0 +1,534 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: #293044;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    color: #20283b;
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 46px;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+p {
+    margin: 0 0 20px;
+}
+
+a {
+    color: #12544d;
+}
+
+a:hover {
+    color: #0d403a;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a:focus, button:focus {
+    outline: 3px solid #12544d;
+    outline-offset: 5px;
+}
+
+header {
+    border-bottom: 1px solid #e2e4ec;
+    background-color: white;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 12px;
+}
+
+nav a {
+    display: block;
+    padding: 8px 12px;
+    color: #293044;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+nav a:hover, nav a.aktivna {
+    color: #12544d;
+    border-color: #176b62;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #cdd0df;
+    background-color: white;
+}
+
+caption {
+    text-align: left;
+    padding-bottom: 16px;
+}
+
+th, td {
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #d9dce7;
+    vertical-align: top;
+}
+
+thead {
+    background-color: #12544d;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eff7f5;
+}
+
+tbody tr:hover {
+    background-color: #dceee8;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #888d9e;
+    border-radius: 4px;
+    background-color: white;
+    color: #293044;
+    font: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #176b62;
+    outline-offset: 2px;
+    background-color: #f5faf8;
+}
+
+textarea {
+    display: block;
+    resize: vertical;
+    height: 146px;
+}
+
+footer {
+    padding: 36px 0;
+    border-top: 1px solid #e2e4ec;
+    background-color: #f5f6f9;
+}
+
+option {
+    padding: 0 2px 1px;
+}
+
+.kontejner {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.zaglavlje {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    gap: 24px;
+}
+
+.logo {
+    color: #176b62;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.uvod-red, .dva-stupca {
+    display: flex;
+    align-items: center;
+}
+
+.uvod-red {
+    gap: 32px;
+}
+
+.uvod-red > div {
+    width: 49%;
+}
+
+.dva-stupca > div {
+    width: 50%;
+}
+
+.uvod-slika {
+    width: 48%;
+    border-radius: 8px;
+    animation: pojavljivanje 0.8s ease-out;
+}
+
+.nadnaslov {
+    color: #12544d;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.dugme {
+    border: 2px solid #176b62;
+    border-radius: 5px;
+    padding: 11px 22px;
+    background-color: #176b62;
+    color: white;
+    display: inline-block;
+    font: inherit;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.dugme:hover {
+    color: white;
+    background-color: #12544d;
+    border-color: #12544d;
+}
+
+.tekst-link {
+    display: inline-block;
+    margin: 16px 0 0 18px;
+    font-weight: bold;
+}
+
+.sekcija {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.naslov-sekcije {
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.kartice {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.kartica {
+    width: 32%;
+    padding: 28px;
+    border: 1px solid #cdd0df;
+    border-top: 4px solid #176b62;
+    border-radius: 5px;
+    transition: border-color 0.2s;
+}
+
+.kartica:hover {
+    border-color: #176b62;
+}
+
+.kartica a {
+    font-weight: bold;
+}
+
+.svetla-sekcija, .naslov-stranice {
+    background-color: #eff7f5;
+}
+
+.dva-stupca {
+    gap: 48px;
+}
+
+.spisak {
+    padding-left: 22px;
+    margin: 0 0 26px;
+}
+
+.spisak li {
+    margin-bottom: 10px;
+}
+
+.poziv {
+    text-align: center;
+}
+
+.dugme-sekundarno {
+    background-color: white;
+    color: #12544d;
+}
+
+.naslov-stranice {
+    padding: 48px 0;
+}
+
+.naslov-stranice h1 {
+    margin-bottom: 16px;
+}
+
+.naslov-stranice p:last-child {
+    margin-bottom: 0;
+}
+
+.usluge-raspored, .kontakt-raspored {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.usluge-raspored > div:first-child {
+    width: 65%;
+}
+
+.kontakt-podaci {
+    width: 43.47%;
+}
+
+.opis-usluge {
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #d9dce7;
+}
+
+.opis-usluge:last-child {
+    border: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.bocni-sadrzaj {
+    width: 30%;
+    padding: 24px;
+    background-color: #eff7f5;
+    border-left: 4px solid #176b62;
+}
+
+.bocni-sadrzaj h2 {
+    font-size: 24px;
+}
+
+.tabela-okvir {
+    overflow-x: auto;
+}
+
+.pitanja {
+    max-width: 850px;
+}
+
+.pitanja h3 {
+    margin-top: 30px;
+}
+
+.pomoc {
+    margin-top: 44px;
+    padding: 30px;
+    background-color: #eff7f5;
+    border-left: 4px solid #176b62;
+}
+
+.kontakt-podaci h3 {
+    margin-top: 22px;
+    margin-bottom: 4px;
+    font-size: 16px;
+}
+
+.kontakt-forma {
+    width: 56.53%;
+}
+
+.napomena {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #eff7f5;
+    border-left: 4px solid #176b62;
+}
+
+.polje {
+    margin-bottom: 20px;
+}
+
+.polje label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-dugmad {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.potvrda-stranica {
+    max-width: 780px;
+    min-height: 585px;
+}
+
+.podnozje {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    font-size: 14px;
+}
+
+.podnozje p {
+    margin: 6px 0 0;
+    max-width: 300px;
+}
+
+.podnozje strong {
+    font-size: 18px;
+    color: #12544d;
+}
+
+@keyframes pojavljivanje {
+    from {
+        opacity: 0.5;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .zaglavlje {
+        display: block;
+        text-align: center;
+    }
+
+    .logo {
+        display: block;
+        margin-bottom: 12px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .kartice {
+        flex-wrap: wrap;
+    }
+
+    .kartica {
+        width: 48%;
+    }
+
+    .kartica:last-child {
+        width: 100%;
+    }
+
+    .dva-stupca, .usluge-raspored, .kontakt-raspored {
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    nav li {
+        display: block;
+        margin: 0;
+        text-align: center;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    .uvod-red, .dva-stupca, .usluge-raspored, .kontakt-raspored, .podnozje, .kartice {
+        display: block;
+    }
+
+    .uvod-red > div, .dva-stupca > div, .usluge-raspored > div:first-child,
+    .uvod-slika, .bocni-sadrzaj, .kontakt-podaci, .kontakt-forma, .kartica {
+        width: 100%;
+    }
+
+    .uvod-red > div {
+        margin-bottom: 32px;
+    }
+
+    .dva-stupca > div:first-child, .kontakt-podaci {
+        margin-bottom: 50px;
+    }
+
+    .usluge-raspored > div:first-child {
+        margin-bottom: 30px;
+    }
+
+    .kartica {
+        margin-bottom: 24px;
+    }
+
+    .kartica:last-child {
+        margin-bottom: 0;
+    }
+
+    .podnozje > div {
+        margin-bottom: 26px;
+    }
+
+    .podnozje > p {
+        margin-bottom: 20px;
+    }
+
+    .naslov-stranice {
+        padding: 36px 0;
+    }
+
+    .sekcija {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+    .pomoc {
+        padding: 22px;
+    }
+
+    .tekst-link {
+        margin-left: 0;
+        display: block;
+    }
+}
